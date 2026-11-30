@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Ese 👋
 
-<!--
-**Ese-Uvie/Ese-Uvie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product security engineer in London, focused on cloud security and risk.
 
-Here are some ideas to get you started:
+**What I work on**
+- Product and cloud security in a large, regulated engineering environment
+- Turning risk into practical, automated controls
+- Infrastructure-as-code, detection and security governance
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently**
+- 📚 Studying for ISACA CRISC, then AWS Certified Security – Specialty
+- 🛠️ Building exam revision apps with spaced repetition, study planning and timed mocks (Vite, vanilla JS)
+
+**Background**
+MSc Information Security
+
+📫 [LinkedIn](https://www.linkedin.com/in/ese-uvie-onome-adjara-msc-miet-0b6a59156)
